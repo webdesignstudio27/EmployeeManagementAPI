@@ -1,0 +1,72 @@
+{{define "navbar"}}
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="/dashboard">
+            Employee Management
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item" id="navDashboard">
+                    <a class="nav-link" href="/dashboard">Dashboard</a>
+                </li>
+
+                <li class="nav-item" id="navEmployee">
+                    <a class="nav-link" href="/employee">Employees</a>
+                </li>
+
+                <li class="nav-item" id="navDepartment">
+                    <a class="nav-link" href="/department">Departments</a>
+                </li>
+
+                <li class="nav-item" id="navDesignation">
+                    <a class="nav-link" href="/designation">Designations</a>
+                </li>
+
+                <li class="nav-item" id="navAttendance">
+                    <a class="nav-link" href="/attendance">Attendance</a>
+                </li>
+
+                <li class="nav-item" id="navLeave">
+                    <a class="nav-link" href="/leave">Leave</a>
+                </li>
+
+                <li class="nav-item" id="navPayroll">
+                    <a class="nav-link" href="/payroll">Payroll</a>
+                </li>
+
+                <li class="nav-item" id="navProfile">
+                    <a class="nav-link" href="/profile">My Profile</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-danger"
+                       href="#"
+                       onclick="logout()">
+                        Logout
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<script src="/static/js/navbar.js"></script>
+
+{{end}}

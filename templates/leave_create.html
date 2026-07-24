@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apply Leave</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body class="bg-light">
+
+    {{template "navbar" .}}
+
+    <div class="container mt-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="card shadow">
+
+                    <div class="card-header bg-primary text-white">
+
+                        <h3 class="mb-0">
+
+                            Apply Leave
+
+                        </h3>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <form id="leaveForm">
+
+                            <!-- Employee -->
+
+                            <div class="mb-3" id="employeeGroup">
+
+                                <label class="form-label">Employee</label>
+
+                                <input type="text" id="employeeName" class="form-control" readonly>
+
+                                <input type="hidden" id="employee">
+
+                            </div>
+                            <!-- Leave Type -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+
+                                    Leave Type
+
+                                </label>
+
+                                <select id="leaveType" class="form-select" required>
+
+                                    <option value="">Select Leave Type</option>
+
+                                    <option value="Casual Leave">
+                                        Casual Leave
+                                    </option>
+
+                                    <option value="Sick Leave">
+                                        Sick Leave
+                                    </option>
+
+                                    <option value="Earned Leave">
+                                        Earned Leave
+                                    </option>
+
+                                    <option value="Maternity Leave">
+                                        Maternity Leave
+                                    </option>
+
+                                    <option value="Paternity Leave">
+                                        Paternity Leave
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- Start Date -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+
+                                    Start Date
+
+                                </label>
+
+                                <input type="date" id="startDate" class="form-control" required>
+
+                            </div>
+
+                            <!-- End Date -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+
+                                    End Date
+
+                                </label>
+
+                                <input type="date" id="endDate" class="form-control" required>
+
+                            </div>
+
+                            <!-- Reason -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+
+                                    Reason
+
+                                </label>
+
+                                <textarea id="reason" rows="4" class="form-control" placeholder="Enter Leave Reason"
+                                    required></textarea>
+
+                            </div>
+
+                            <!-- Status -->
+
+                            <div class="mb-4">
+
+                                <label class="form-label">
+                                    Status
+                                </label>
+
+                                <input type="text" id="status" class="form-control" value="Pending" readonly>
+
+                            </div>
+
+                            <div class="d-flex justify-content-between">
+
+                                <a href="/leave" class="btn btn-secondary">
+
+                                    Back
+
+                                </a>
+
+                                <button type="submit" class="btn btn-success">
+
+                                    Apply Leave
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="/static/js/leave.js"></script>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            loadEmployees();
+
+        });
+
+    </script>
+
+</body>
+
+</html>

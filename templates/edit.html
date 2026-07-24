@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Employee</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+
+<body class="bg-light">
+
+
+{{template "navbar" .}}
+
+
+
+<div class="container mt-5">
+
+
+    <div class="row justify-content-center">
+
+
+        <div class="col-lg-6">
+
+
+            <div class="card shadow">
+
+
+                <div class="card-header bg-warning">
+
+
+                    <h3 class="mb-0 text-dark">
+
+                        Edit Employee
+
+                    </h3>
+
+
+                </div>
+
+
+
+                <div class="card-body">
+
+
+                    <form id="editEmployeeForm">
+
+
+                        <input type="hidden" id="id">
+
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Name
+                            </label>
+
+                            <input 
+                                type="text" 
+                                id="name" 
+                                class="form-control"
+                                maxlength="50"
+                                required>
+
+                        </div>
+
+
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Email
+                            </label>
+
+                            <input 
+                                type="email" 
+                                id="email" 
+                                class="form-control"
+                                required>
+
+                        </div>
+
+
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Department
+                            </label>
+
+
+                            <select id="department" class="form-select" required>
+
+                                <option value="">
+                                    Select Department
+                                </option>
+
+
+                            </select>
+
+
+                        </div>
+
+
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Designation
+                            </label>
+
+
+                            <select id="designation" class="form-select" required>
+
+
+                                <option value="">
+                                    Select Designation
+                                </option>
+
+
+                            </select>
+
+
+                        </div>
+
+
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Salary
+                            </label>
+
+
+                            <input 
+                                type="number" 
+                                id="salary" 
+                                class="form-control"
+                                required>
+
+
+                        </div>
+
+
+
+
+                        <div class="d-flex justify-content-between">
+
+
+                            <a href="/employee" class="btn btn-secondary">
+
+                                Back
+
+                            </a>
+
+
+
+                            <button 
+                                type="button"
+                                class="btn btn-warning"
+                                onclick="updateEmployee()">
+
+                                Update Employee
+
+                            </button>
+
+
+
+                        </div>
+
+
+
+                    </form>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+<script src="/static/js/app.js"></script>
+
+
+
+
+
+
+
+</body>
+
+</html>
